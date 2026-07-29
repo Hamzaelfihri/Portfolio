@@ -1,15 +1,12 @@
 import React from "react";
 import Image from "next/image";
-// import { ScrollProgress } from "@/components/magicui/scroll-progress";
-// import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-// import { ChevronRight, ArrowUpRight, Github, ExternalLink } from "lucide-react";
-import { Dribbble, Instagram, TwitterIcon } from "lucide-react";
+import { Instagram, TwitterIcon, Github } from "lucide-react";
+
 import HtmlIcon from "@/components/icons/html";
 import CssIcon from "@/components/icons/css";
 import NodeJs from "@/components/icons/nodeJs";
 import LinkedInIcon from "@/components/icons/linkedIn";
-import BehenceIcon from "@/components/icons/behence";
 import BootstrapIcon from "@/components/icons/bootstrap";
 import JavaScriptIcon from "@/components/icons/javascript";
 import LaravelIcon from "@/components/icons/laravel";
@@ -21,10 +18,8 @@ import PostgreSQLIcon from "@/components/icons/postgresql";
 import PythonIcon from "@/components/icons/python";
 import ReactIcon from "@/components/icons/react";
 import TailwindIcon from "@/components/icons/tailwindcss";
-import { BorderBeam } from "@/components/magicui/border-beam";
-import { Github } from "lucide-react";
-import { Twitter } from "next/dist/lib/metadata/types/twitter-types";
 
+import { BorderBeam } from "@/components/magicui/border-beam";
 const width = 40;
 const height = 40;
 
