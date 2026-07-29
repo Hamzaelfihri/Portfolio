@@ -8,7 +8,7 @@ import Link from "next/link";
 import { Ripple } from "../magicui/ripple";
 // import { BorderBeam } from "../magicui/border-beam";
 export default function BentoGrid() {
-  const cv = "cv.pdf";
+  const cv = "/cv.pdf";
   return (
     <div className="grid gap-10">
       {/* first col */}
@@ -63,7 +63,7 @@ export default function BentoGrid() {
 
             <div className="flex gap-6">
               <a
-                href="https://www.linkedin.com/in/surya-man-kedem/"
+                href={cv}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-lg font-medium"

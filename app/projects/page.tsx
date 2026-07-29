@@ -4,66 +4,63 @@ import React from "react";
 
 export default function page() {
   return (
-    <div className="grid sm:grid-cols-3 gap-10">
+    <div className="grid sm:grid-cols-3 gap-10 px-6 md:px-12 py-16 max-w-7xl mx-auto">
       {/* left column */}
       <div className="grid grid-flow-row gap-10 order-2 sm:order-1">
-        <div>
-          <ProjectCard
-            link="/projects/projectDetails/uniThrift"
-            live="https://uni-thrift.vercel.app/"
-            title="Uni-Thrift"
-            description="Uni-Thrift: Secondhand Shop Platform"
-            imageUrl="https://necatikcl.dev/images/works/cryptosea.png"
-          />
-        </div>
-        <div>
-          <ProjectCard
-            link="/projects/projectDetails/kms"
-            live="https://knowledge-management-system.vercel.app"
-            title="H&K Knowledge Management System"
-            description="Next gen bot for crypto-currencies."
-            imageUrl="https://necatikcl.dev/images/works/cryptosea.png"
-          />
-        </div>
+        <ProjectCard
+          link="https://github.com/Hamzaelfihri/StayEase-FullStack-Hotel-Booking-Platform-Laravel-React-"
+          title="Plateforme de Réservation de Services"
+          description="Développement Full Stack React.js + Laravel – Plateforme SaaS complète – Intégration API – Panneau admin – CRUD sécurisé JWT"
+          imageUrl="/projects/reservation-dashboard.png"
+        />
+
+        <ProjectCard
+          link="https://github.com/hamzaelfehrii/agricultural-management"
+          title="Application de Gestion de Produits Agricoles"
+          description="Interface CRUD PHP/MySQL – Catalogue avec filtres avancés et recherche – Système panier et validation commandes – Optimisation SQL"
+          imageUrl="/projects/agri-management.png"
+        />
       </div>
+
       {/* right column */}
       <div className="grid sm:col-span-2 order-1 sm:order-2 gap-10">
-        <div className="flex items-center justify-center">
-          <h1 className="uppercase text-4xl font-bold">All Projects</h1>
+        {/* ✅ Titre centré sur sa ligne */}
+        <div className="col-span-full flex justify-center mb-14">
+          <h1 className="uppercase text-4xl font-bold text-center">
+            All Projects
+          </h1>
         </div>
-        <div className=" grid sm:grid-cols-2 gap-10">
-          <div>
-            <ProjectCard
-              link="/projects/projectDetails/airlineProject"
-              live="https://online-flight-booking-system.vercel.app"
-              title="Low-Cost Airline Booking System"
-              description="Next gen bot for crypto-currencies."
-              imageUrl="/projects/flight.png"
-            />
-          </div>
-          <div>
-            <ProjectCard
-              link="/projects/projectDetails/eVoting"
-              title="H&L E-Voting System"
-              description="Next gen bot for crypto-currencies."
-              imageUrl="https://necatikcl.dev/images/works/cryptosea.png"
-            />
-          </div>
-          <div>
-            <ProjectCard
-              title="Kedem Samaj UK"
-              description="Community based website"
-              imageUrl="https://necatikcl.dev/images/works/cryptosea.png"
-            />
-          </div>
-          <div>
-            <ProjectCard
-              
-              title="Yakthung Wensa Chumbho UK"
-              description="Yakthung Wensa Chumbho UK is a sister organisation of Kirat Yakthung Chumlung UK"
-              imageUrl="https://necatikcl.dev/images/works/cryptosea.png"
-            />
-          </div>
+
+        {/* ✅ Cartes projets */}
+        <div className="grid sm:grid-cols-2 gap-10">
+          <ProjectCard
+            link="https://github.com/Hamzaelfihri/Laravel-React-E-Commerce"
+            title="Plateforme E-commerce Full Stack"
+            description="Laravel 10 • React.js • Redux • MySQL • Stripe API – Paiement sécurisé – Dashboard admin"
+            imageUrl="/projects/ecommerce-dashboard.png"
+          />
+
+          <ProjectCard
+            link="https://github.com/hamzaelfehrii/chatbot-ia"
+            title="Chatbot IA Personnalisé"
+            description="Python • NLP • JSON – Moteur conversationnel avec traitement du langage naturel"
+            imageUrl="/projects/chatbot-interface.jpg"
+          />
+
+          <ProjectCard
+            link="https://github.com/Hamzaelfihri/social-network-fullstack"
+            title="Réseau Social Full Stack"
+            description="Symfony 7 · API Platform · React · PostgreSQL · Docker · JWT · OpenAPI · Tailwind CSS• API REST sécurisée (JWT + refresh) avec gestion des utilisateurs, posts, commentaires, likes et follows• Implémentation d’un feed personnalisé, filtres et pagination + upload d’images (Base64)• Frontend React responsive (Feed, Explore, Profil) avec intégration API via Axioq• Panel d’administration (EasyAdmin) et documentation API avec OpenAPI / Swagger"
+            imageUrl="/projects/image.png"
+          />
+
+          {/* ✅ EcoTrack = In Progress */}
+          <ProjectCard
+            link="https://github.com/souf21/ecotrack-db-SAH"
+            title="EcoTrack – Gestion Déchets Intelligents"
+            description="Microservices IoT/Supabase – Dashboard conteneurs, graphiques remplissage, stats tournées, analytics"
+            imageUrl="/projects/ecotrack-dashboard.png"
+          />
         </div>
       </div>
     </div>

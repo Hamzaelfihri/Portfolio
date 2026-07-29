@@ -31,26 +31,26 @@ export default function ProfileGrid() {
               <div className="col-span-4 flex items-center gap-4">
                 <UserRound />
                 <div className="flex flex-col">
-                  <span className="">Hi, I&apos;m Surya Man Kedem.</span>
+                  <span className="">Hi, I&apos;m EL FEHRI Hamza.</span>
                   <span className="text-sm uppercase opacity-50">
-                    MSc. Software Engineering Graduate<br></br>Frontend | Backend & UI/UX
-                    Specialist
+                    MSc. Software Engineering <br></br>Frontend | Backend & UI/UX
+                    & DATA ANALYST
                   </span>
                 </div>
               </div>
               <div className="flex items-center justify-self-auto gap-4">
                 <div className="flex justify-center items-center mt-2">
-                  <a href="https://github.com/SuryaLimbu" className=" bg-card border   rounded-xl p-1">
+                  <a href="https://github.com/Hamzaelfihri" className=" bg-card border   rounded-xl p-1">
                     <GithubIcon width={28} height={28} />
                   </a>
                 </div>
                 <div className="flex justify-center items-center mt-2">
-                  <a href="https://www.linkedin.com/in/surya-man-kedem/" className="bg-card border   rounded-xl p-1">
+                  <a href="https://www.linkedin.com/in/hamza-el-fehri/" className="bg-card border   rounded-xl p-1">
                     <LinkedInIcon width={28} height={28} />
                   </a>
                 </div>
                 <div className="flex justify-center items-center mt-2">
-                  <a href="mailto:suryamankedem@gmail.com" className="bg-card border   rounded-xl p-1">
+                  <a href="mailto:hamzaelfehri93@gmail.com" className="bg-card border   rounded-xl p-1">
                     <Mail width={28} height={28} />
                   </a>
                 </div>
