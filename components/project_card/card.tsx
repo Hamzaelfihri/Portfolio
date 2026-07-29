@@ -1,5 +1,5 @@
+import Image from "next/image";
 import { ArrowRight, ExternalLink } from "lucide-react";
-import React from "react";
 
 interface ProjectCard {
   imageUrl: string;
@@ -7,7 +7,7 @@ interface ProjectCard {
   description: string;
   link?: string | null;
   live?: string | null;
-  status?: "progress"; // ✅ ajout du status
+  status?: "progress";
 }
 
 export default function ProjectCard({
@@ -20,9 +20,11 @@ export default function ProjectCard({
 }: ProjectCard) {
   return (
     <div className="card_bg p-4 gap-4">
-      <img
+      <Image
         src={imageUrl}
         alt="Project Image"
+        width={600}
+        height={400}
         className="object-cover rounded-3xl"
       />
 
@@ -34,7 +36,6 @@ export default function ProjectCard({
 
       <div className="flex gap-2 items-center">
         <div className="flex gap-6 items-center py-2">
-          {/* ✅ Bouton principal */}
           {status === "progress" ? (
             <span className="uppercase text-xs bg-green-600 rounded-3xl py-1 px-2 text-background">
               In Progress
@@ -48,7 +49,6 @@ export default function ProjectCard({
             </a>
           ) : null}
 
-          {/* ✅ Bouton Live */}
           {live != null ? (
             <a
               href={live}
