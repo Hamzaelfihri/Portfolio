@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Surya Man Kedem - Software Engineer & UI/UX Designer",
+  title: "EL FEHRI Hamza - Software Engineer | Frontend & Backend | UI/UX & Data Analyst",
   description:
     "Portfolio of Surya Man Kedem, showcasing expertise in React, Next.js, and UI/UX Design.",
 };
